@@ -31,6 +31,16 @@ export const galleryItems: GalleryItem[] = [
     accent: "peach",
   },
   {
+    id: "girl-birthday-3",
+    src: "/assets/עמדת_בלונים_מעוצבת_יומולדת_ילדה_3.jpeg",
+    title: "עמדת יום הולדת פרפר ופפיונים לילדה",
+    alt: "עמדת בלונים מעוצבת ליום הולדת ילדה עם בלון פרפר גדול, סוס נדנדה ופפיונים ורודים",
+    category: "balloons",
+    width: 1536,
+    height: 2048,
+    accent: "pink",
+  },
+  {
     id: "girl-birthday-1",
     src: "/assets/עמדת_בלונים_מעוצבת_יומולדת_ילדה_1.jpeg",
     title: "עמדת בלונים ליום הולדת ילדה",

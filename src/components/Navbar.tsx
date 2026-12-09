@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
@@ -38,18 +39,17 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-4">
         <a
           href="#top"
-          className="inline-flex items-center gap-2.5 group focus-visible:rounded-xl"
+          aria-label={siteConfig.brandName}
+          className="inline-flex items-center group focus-visible:rounded-xl shrink-0"
         >
-          <span
-            className="relative flex items-center justify-center w-9 h-9 rounded-full bg-pink/25 border border-pink/40 transition-transform duration-300 group-hover:scale-105"
-            aria-hidden="true"
-          >
-            <span className="w-3.5 h-4 rounded-full bg-pink -translate-x-0.5 -translate-y-0.5 rotate-6" />
-            <span className="w-3 h-3.5 rounded-full bg-yellow translate-x-1 translate-y-0.5 -rotate-12 -mr-1.5" />
-          </span>
-          <span className="font-display text-lg sm:text-2xl tracking-tight text-charcoal whitespace-nowrap">
-            {siteConfig.brandName}
-          </span>
+          <Image
+            src="/logo.png"
+            alt={siteConfig.brandName}
+            width={1536}
+            height={1024}
+            priority
+            className="h-12 sm:h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+          />
         </a>
 
         <nav

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "motion/react";
 import { getWhatsAppUrl, siteConfig } from "@/config/site";
 import {
@@ -100,15 +101,19 @@ export function ContactFooterSection() {
       {/* Clean Minimal Footer */}
       <footer className="relative z-10 border-t border-cream/12">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-5 text-sm text-cream/70">
-          <div className="flex items-center gap-2.5">
-            <span
-              className="w-3 h-3 rounded-full bg-pink inline-block"
-              aria-hidden="true"
+          <a
+            href="#top"
+            aria-label={siteConfig.brandName}
+            className="inline-flex items-center rounded-2xl bg-cream px-3.5 py-1.5 shadow-sm transition-transform hover:scale-[1.02]"
+          >
+            <Image
+              src="/logo.png"
+              alt={siteConfig.brandName}
+              width={1536}
+              height={1024}
+              className="h-10 w-auto object-contain"
             />
-            <span className="font-display text-lg text-cream">
-              {siteConfig.brandName}
-            </span>
-          </div>
+          </a>
 
           <nav
             aria-label="ניווט תחתון"

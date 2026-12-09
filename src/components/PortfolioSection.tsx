@@ -159,12 +159,19 @@ export function PortfolioSection() {
                   className="w-full h-auto block transition-transform duration-500 ease-out group-hover:scale-[1.04]"
                 />
 
-                {/* Subtle editorial caption overlay on hover */}
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/72 via-charcoal/12 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 flex flex-col justify-between p-3.5 sm:p-4">
+                {/* Mobile visible small title */}
+                <div className="sm:hidden pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal/80 via-charcoal/35 to-transparent pt-7 pb-2.5 px-3">
+                  <span className="block text-cream text-[11px] font-medium leading-snug line-clamp-2">
+                    {item.title}
+                  </span>
+                </div>
+
+                {/* Desktop hover editorial caption overlay */}
+                <div className="hidden sm:flex pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/72 via-charcoal/12 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 flex-col justify-between p-4">
                   <span className="self-end inline-flex items-center justify-center w-8 h-8 rounded-full bg-cream/90 text-charcoal shadow-sm">
                     <ZoomIn className="w-4 h-4" />
                   </span>
-                  <span className="text-cream text-xs sm:text-sm font-medium leading-snug">
+                  <span className="text-cream text-sm font-medium leading-snug">
                     {item.title}
                   </span>
                 </div>

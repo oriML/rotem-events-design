@@ -183,8 +183,8 @@ export function HeroSection() {
                 className="absolute top-0 right-2 sm:right-6 w-[66%] sm:w-[62%] h-[78%] frame-arch overflow-hidden border-[5px] border-cream shadow-[0_24px_54px_rgba(41,37,43,0.14)] z-10"
               >
                 <Image
-                  src="/assets/עמדת_בלונים_מעוצבת_יומולדת_ילדה_1.jpeg"
-                  alt="עמדת יום הולדת מעוצבת לילדה עם בלון פרפר ופפיונים ורודים"
+                  src="/assets/עמדת_בלונים_מעוצבת_יומולדת_ילדה_3.jpeg"
+                  alt="עמדת יום הולדת מעוצבת לילדה עם בלון פרפר, סוס נדנדה ופפיונים ורודים"
                   fill
                   priority
                   sizes="(max-width: 768px) 65vw, 34vw"
