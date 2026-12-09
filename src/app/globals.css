@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FFF9F2;
+  --color-cream-deep: #F6EDE2;
+  --color-pink: #F48AA8;
+  --color-pink-deep: #D4587E;
+  --color-peach: #FFB38A;
+  --color-yellow: #FFD76A;
+  --color-mint: #A9DCCB;
+  --color-lavender: #B8A6E8;
+  --color-charcoal: #29252B;
+  --color-charcoal-soft: #564E59;
+
+  --font-display: var(--font-secular-one), "Secular One", sans-serif;
+  --font-sans: var(--font-heebo), "Heebo", sans-serif;
+}
+
+:root {
+  --bg-cream: #FFF9F2;
+  --bg-cream-deep: #F6EDE2;
+  --ink-charcoal: #29252B;
+  --ink-muted: #564E59;
+  --accent-pink: #F48AA8;
+  --accent-peach: #FFB38A;
+  --accent-yellow: #FFD76A;
+  --accent-mint: #A9DCCB;
+  --accent-lavender: #B8A6E8;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-cream);
+  color: var(--ink-charcoal);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-charcoal);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Lightweight CSS animations for decorative celebratory elements */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(2.5deg);
+  }
+}
+
+@keyframes float-medium {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(2deg);
+  }
+  50% {
+    transform: translate3d(6px, -18px, 0) rotate(-3deg);
+  }
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-5px, -10px, 0) scale(1.04);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(0.95) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1) rotate(12deg);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6.4s ease-in-out infinite;
+}
+
+.animate-float-medium {
+  animation: float-medium 5.2s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: float-gentle 7.2s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 4.4s ease-in-out infinite;
+}
+
+/* Editorial arch & organic photo frames */
+.frame-arch {
+  border-radius: 999px 999px 28px 28px;
+}
+
+.frame-pill-top {
+  border-radius: 140px 28px 28px 28px;
+}
+
+.frame-editorial {
+  border-radius: 28px 28px 120px 28px;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2.5px solid #29252B;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float-slow,
+  .animate-float-medium,
+  .animate-float-gentle,
+  .animate-twinkle {
+    animation: none !important;
+  }
+}

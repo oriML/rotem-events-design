@@ -1,0 +1,276 @@
+# Project: Creative Event Design – Premium Playful Landing Page
+
+Act as a Senior Creative Director, Award-Winning UI/UX Designer, and Senior Frontend Engineer.
+
+Your mission is to design and implement a visually outstanding, highly interactive, conversion-focused Hebrew RTL landing page for a creative event design business.
+
+This must NOT look like a generic business website or a standard template. Create a distinctive visual experience that communicates creativity, joy, imagination, craftsmanship, and excitement.
+
+## 1. First: Inspect the Project
+
+Before implementation:
+- Inspect the existing repository, framework, dependencies, and project structure.
+- Preserve the existing architecture and coding conventions.
+- Reuse existing assets wherever relevant.
+- Identify all available images and videos in the project.
+- There are approximately 30 original photos and one video available for the website.
+- Treat the original work as the primary visual content. Do not replace it with generic stock photography.
+- Do not invent business details, testimonials, contact information, or social links.
+
+If the project is empty, establish a clean, modern frontend architecture.
+
+## 2. Creative Direction – Playful Elegance
+
+The design should combine:
+- Playfulness and sophistication.
+- Colorful, joyful visual elements.
+- Modern editorial-style layouts.
+- Organic shapes and asymmetrical compositions.
+- Beautiful typography.
+- Rich imagery and subtle motion.
+
+Think of a premium creative studio mixed with a colorful celebration playground.
+
+Avoid:
+- Generic SaaS layouts.
+- Corporate-looking sections.
+- Excessive rounded cards.
+- Overused gradients.
+- Childish cartoon aesthetics.
+- Excessive animations that distract from the content.
+
+## 3. Typography – A Distinctive Hebrew Identity
+
+Typography is a major part of the visual identity.
+
+Use Google Fonts:
+- Primary display font: Secular One.
+- Secondary font: Heebo.
+
+Use Secular One for expressive, large Hebrew headlines.
+Use Heebo for readable body text, navigation, and supporting content.
+
+Typography should feel bold, confident, playful, and editorial.
+
+All content must be written in natural Hebrew.
+
+## 4. Color System
+
+Create a consistent visual language based on:
+
+- Warm Cream: #FFF9F2
+- Playful Pink: #F48AA8
+- Peach: #FFB38A
+- Soft Yellow: #FFD76A
+- Mint Green: #A9DCCB
+- Lavender: #B8A6E8
+- Deep Charcoal: #29252B
+
+Use cream as the primary background.
+Introduce colorful sections and decorative elements strategically.
+
+The result should feel vibrant without becoming visually overwhelming.
+
+## 5. Page Architecture
+
+Build a complete single-page landing experience.
+
+### SECTION A – Hero: Make a Statement
+
+The first screen must immediately communicate the brand personality.
+
+Headline direction:
+"הופכים כל אירוע לחוויה שאי אפשר לשכוח"
+
+Supporting text:
+"עיצוב אירועים, מתוקים בהתאמה אישית ופריטים מיוחדים שהופכים כל חגיגה לקצת יותר קסומה."
+
+Include:
+- A large, visually rich composition using actual project photography.
+- An asymmetric image collage with overlapping images.
+- Floating decorative elements: balloons, stars, confetti, ribbons, and organic shapes.
+- A prominent WhatsApp CTA.
+- A secondary CTA that scrolls to the gallery.
+
+The hero should feel alive, expressive, and memorable.
+
+### SECTION B – Creative Services
+
+Create a visually engaging presentation of the business offerings:
+
+1. עיצוב אירועים
+2. שולחנות מתוקים ומגשי קינוחים
+3. ממתקים ומיתוג בהדפסה אישית
+4. עיצוב בלונים
+5. מעמדים, ספסלים וריהוט מעוצב
+
+Each category should have:
+- A relevant original image.
+- A distinctive visual composition.
+- Interactive hover states.
+- A short Hebrew description.
+
+Avoid presenting everything as identical cards. Introduce visual variation.
+
+### SECTION C – The Portfolio
+
+This is one of the most important sections.
+
+Create a beautiful editorial-style masonry gallery using the available original photos.
+
+Requirements:
+- Support approximately 30 images.
+- Use varying image sizes and aspect ratios.
+- Create a visually balanced composition.
+- Smooth image reveal animations on scroll.
+- Subtle hover zoom.
+- Clicking an image opens an elegant full-screen lightbox.
+- Include next/previous navigation.
+- Ensure mobile gallery usability.
+
+If the project includes a video, integrate it into the portfolio as a featured visual element with a custom play button.
+
+Do not use placeholder images when original images are available.
+
+### SECTION D – Personal Touch
+
+Create a visually distinctive section communicating the value of personalized design.
+
+Headline direction:
+"כי לכל חגיגה מגיע להיות מיוחדת."
+
+Emphasize:
+- Personal attention.
+- Custom-made creations.
+- Attention to small details.
+- Combining imagination with practical execution.
+
+Use a creative composition combining typography, photographs, and decorative elements.
+
+### SECTION E – Contact / Conversion
+
+Create a strong closing section.
+
+Headline:
+"יש לכם סיבה לחגוג? בואו נעשה את זה מיוחד!"
+
+Include:
+- Prominent WhatsApp contact button.
+- A short invitation to share an idea.
+- Decorative celebratory elements.
+- A clean footer.
+
+Use configurable contact details rather than inventing a phone number.
+
+## 6. Animation & Interaction – Essential
+
+Use Motion (formerly Framer Motion) for React animations.
+
+Use CSS for lightweight decorative animations.
+
+Implement:
+
+**Hero**
+- Floating balloons with different animation durations.
+- Gentle floating decorative shapes.
+- Staggered headline entrance.
+- Smooth entrance of the hero image collage.
+
+**Scrolling**
+- Scroll-triggered section reveals.
+- Staggered image animations.
+- Subtle parallax on selected decorative elements.
+
+**Portfolio**
+- Smooth image hover transitions.
+- Elegant lightbox opening and closing.
+- Smooth gallery navigation.
+
+**Micro-interactions**
+- Buttons with attractive hover feedback.
+- Interactive service items.
+- Subtle decorative movement.
+
+Animations should be smooth and intentional.
+
+Respect prefers-reduced-motion.
+Avoid unnecessary animation libraries and heavy runtime effects.
+
+## 7. Navigation
+
+Create a minimal, elegant RTL navigation bar.
+
+Requirements:
+- Hebrew navigation.
+- Transparent or cream background initially.
+- Sticky behavior when scrolling.
+- Smooth anchor navigation.
+- Prominent WhatsApp CTA.
+- Mobile-friendly hamburger menu.
+
+## 8. Responsive Design
+
+Mobile-first implementation.
+
+The website must look excellent on:
+- Mobile phones.
+- Tablets.
+- Desktop screens.
+
+Pay particular attention to:
+- RTL layout consistency.
+- Image positioning.
+- Text wrapping.
+- Touch-friendly interactions.
+- Hero composition on narrow screens.
+
+Do not simply shrink the desktop layout.
+
+## 9. Technical Requirements
+
+- Use the existing framework and project architecture.
+- If using React, use reusable components.
+- Use Motion for React animations.
+- Use CSS animations for simple decorative effects.
+- Optimize images and lazy-load below-the-fold content.
+- Use semantic HTML.
+- Implement accessibility best practices.
+- Ensure fast initial rendering.
+- Avoid unnecessary dependencies.
+- No unnecessary code comments.
+- Keep components clean, modular, and maintainable.
+
+## 10. Design Quality Standards
+
+The final result should feel like a professionally designed creative studio website.
+
+Prioritize:
+1. Strong visual identity.
+2. Original photography.
+3. Beautiful Hebrew typography.
+4. Creative composition.
+5. Smooth and meaningful interactions.
+6. Excellent mobile experience.
+7. Clear conversion paths.
+
+Do not stop after creating a basic layout.
+
+Implement the complete experience, run the application, inspect the actual result, and refine any visual inconsistencies.
+
+The final website should make visitors think:
+
+"וואו, אני רוצה שגם האירוע שלי ייראה ככה."
+
+**Important:** Make creative design decisions independently. Do not interrupt implementation with unnecessary clarification questions. Use clearly identifiable configuration placeholders wherever business information is missing.
+
+## Mandatory Design Corrections
+
+- Completely ignore the previously mentioned video. It is no longer part of the project.
+- Build the entire visual experience around the approximately 30 original photographs.
+- Do not create a generic event-business template.
+- Establish a distinctive art direction with editorial layouts, asymmetric image compositions, expressive Hebrew typography, overlapping visual elements, playful decorative illustrations, and intentional whitespace.
+- Make the website feel like a premium creative design studio, not a generic party-supply business.
+- Use Motion and CSS for polished, purposeful animations.
+- Perform actual visual QA on desktop and mobile, identify generic-looking or visually weak sections, and refine them before completion.
+
+Do not consider the task complete until the website has a coherent, distinctive visual identity across all sections.
