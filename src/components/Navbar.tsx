@@ -72,7 +72,7 @@ export function Navbar() {
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2 rounded-full bg-charcoal text-cream px-5 py-2.5 text-sm font-medium whitespace-nowrap transition-all duration-200 hover:bg-pink-deep hover:-translate-y-0.5 shadow-[0_6px_18px_rgba(41,37,43,0.14)]"
+            className="hidden sm:inline-flex items-center gap-2 rounded-full bg-pink text-charcoal px-5 py-2.5 text-sm font-bold whitespace-nowrap transition-all duration-200 hover:bg-yellow hover:-translate-y-0.5 shadow-[0_8px_22px_rgba(244,138,168,0.32)]"
           >
             <WhatsAppIcon className="w-4 h-4 shrink-0" />
             <span>דברו איתנו בוואטסאפ</span>
@@ -120,7 +120,7 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMobileOpen(false)}
-                className="mt-2 inline-flex items-center justify-center gap-2.5 rounded-full bg-charcoal text-cream px-6 py-3.5 text-base font-medium hover:bg-pink-deep transition-colors"
+                className="mt-2 inline-flex items-center justify-center gap-2.5 rounded-full bg-pink text-charcoal px-6 py-3.5 text-base font-bold hover:bg-yellow transition-colors shadow-[0_8px_22px_rgba(244,138,168,0.3)]"
               >
                 <WhatsAppIcon className="w-5 h-5" />
                 <span>שלחו לנו הודעה בוואטסאפ</span>

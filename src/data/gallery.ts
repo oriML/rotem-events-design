@@ -41,16 +41,6 @@ export const galleryItems: GalleryItem[] = [
     accent: "pink",
   },
   {
-    id: "girl-birthday-1",
-    src: "/assets/עמדת_בלונים_מעוצבת_יומולדת_ילדה_1.jpeg",
-    title: "עמדת בלונים ליום הולדת ילדה",
-    alt: "עמדת יום הולדת מעוצבת לילדה עם בלון פרפר, פפיונים ורודים, סוס נדנדה ובלוני פסטל",
-    category: "balloons",
-    width: 1536,
-    height: 2048,
-    accent: "pink",
-  },
-  {
     id: "balloon-floral-2",
     src: "/assets/עיצוב_בלונים_2.jpeg",
     title: "מארז בלון שקוף עם פרחים וסרטי סאטן",
@@ -129,16 +119,6 @@ export const galleryItems: GalleryItem[] = [
     width: 1536,
     height: 2048,
     accent: "lavender",
-  },
-  {
-    id: "girl-birthday-2",
-    src: "/assets/עמדת_בלונים_מעוצבת_יומולדת_ילדה_2.jpeg",
-    title: "פינת יום הולדת ורודה לילדה",
-    alt: "עיצוב בלונים ועמדת יום הולדת לילדה בגווני ורוד פסטל ולבן",
-    category: "balloons",
-    width: 1536,
-    height: 2048,
-    accent: "pink",
   },
   {
     id: "baby-table-1",
