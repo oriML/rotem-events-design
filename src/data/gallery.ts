@@ -51,6 +51,16 @@ export const galleryItems: GalleryItem[] = [
     accent: "lavender",
   },
   {
+    id: "unicorn-birthday-cake-2",
+    src: "/assets/עוגת_יומולדת_ילדה_שנתיים_חד_קרן.jpeg",
+    title: "עוגת יום הולדת שנתיים בעיצוב חד קרן",
+    alt: "עוגת יום הולדת מעוצבת לילדה בת שנתיים עם זילוף שושני קצפת ורוד ושמנת, דף אכיל חד קרן וקשת בענן",
+    category: "sweets",
+    width: 2048,
+    height: 1408,
+    accent: "pink",
+  },
+  {
     id: "cupcakes-bows",
     src: "/assets/קינוחים_מעוצבים_1.jpeg",
     title: "קאפקייקס מעוצבים עם הדפס פפיונים",
