@@ -37,14 +37,14 @@ export function PersonalTouchSection() {
     <section id="personal-touch" className="relative bg-cream">
       <ScallopDivider fill="#F6EDE2" />
 
-      <div className="relative bg-cream-deep py-16 sm:py-24 overflow-hidden">
+      <div className="relative bg-cream-deep pt-16 sm:pt-24 overflow-hidden">
         {/* Soft studio pastel wash */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-24 left-10 w-80 h-80 rounded-full bg-pink/16 blur-3xl"
+          className="pointer-events-none absolute bottom-4 left-10 w-80 h-80 rounded-full bg-pink/16 blur-3xl"
         />
 
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 pb-16 sm:pb-24 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
             {/* Editorial Visual Composition (Right in RTL) */}
             <motion.div
@@ -144,9 +144,9 @@ export function PersonalTouchSection() {
             </div>
           </div>
         </div>
-      </div>
 
-      <ScallopDivider fill="#29252B" className="bg-cream-deep" />
+        <ScallopDivider fill="#29252B" className="relative z-10" />
+      </div>
     </section>
   );
 }
